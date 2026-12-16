@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rannoch Americas – Ocean Rowing Boats</title>
+  <meta name="description" content="Rannoch Americas – ocean rowing boats and support for the Americas. Get in touch with our team.">
+  <link rel="icon" href="https://cdn.prod.website-files.com/575563f8e00e5fe22ed8614f/575563f8e00e5fe22ed86152_rannoch-favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&family=Titillium+Web:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    /* Brand values taken from rannochadventure.com */
+    :root {
+      --red: #b61616;
+      --red-dark: #8f1010;
+      --ink: #333333;
+      --nav: #494645;
+      --white: #ffffff;
+      --sea-1: #0b2a3f;
+      --sea-2: #164e6e;
+      --sea-3: #2f7fa3;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; }
+    body {
+      font-family: Roboto, sans-serif;
+      font-weight: 300;
+      color: var(--ink);
+      background: var(--white);
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+    h1, h2, .nav-link, .btn {
+      font-family: "Titillium Web", sans-serif;
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 5vw;
+      background: var(--white);
+      box-shadow: 0 2px 6px rgba(0, 0, 0, .15);
+      position: relative;
+      z-index: 2;
+    }
+    .logo img { height: 46px; display: block; }
+    .nav-link {
+      color: var(--red);
+      font-weight: 700;
+      font-size: 14px;
+      text-transform: uppercase;
+      text-decoration: none;
+    }
+    .nav-link:hover { color: var(--nav); }
+
+    /* Hero */
+    .hero {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 80px 5vw;
+      background:
+        radial-gradient(ellipse at 70% 20%, rgba(255,255,255,.18), transparent 55%),
+        linear-gradient(180deg, var(--sea-3) 0%, var(--sea-2) 45%, var(--sea-1) 100%);
+    }
+    .card {
+      max-width: 720px;
+      width: 100%;
+      background: rgba(255, 255, 255, .9);
+      border-right: 8px solid var(--red);
+      border-radius: 4px;
+      padding: 44px 48px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, .25);
+    }
+    h1 {
+      margin: 0 0 6px;
+      color: #000;
+      font-size: clamp(32px, 5vw, 45px);
+      font-weight: 700;
+      line-height: 1.1;
+      text-transform: uppercase;
+    }
+    .tagline {
+      margin: 0 0 24px;
+      font-family: "Titillium Web", sans-serif;
+      font-weight: 600;
+      color: var(--red);
+      font-size: 18px;
+      text-transform: uppercase;
+      letter-spacing: .04em;
+    }
+    p { font-size: 17px; line-height: 1.6; margin: 0 0 18px; }
+    p strong { font-weight: 500; }
+
+    .contact {
+      margin-top: 28px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(0, 0, 0, .12);
+    }
+    .contact h2 {
+      margin: 0 0 12px;
+      font-size: 22px;
+      color: var(--nav);
+      text-transform: uppercase;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--red);
+      color: var(--white);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 18px;
+      padding: 12px 24px;
+      border-radius: 2px;
+      transition: background .15s;
+      word-break: break-all;
+    }
+    .btn:hover, .btn:focus-visible { background: var(--red-dark); }
+
+    /* Footer */
+    footer {
+      background: var(--nav);
+      color: #ddd;
+      font-size: 14px;
+      text-align: center;
+      padding: 18px 5vw;
+    }
+    footer a { color: #fff; }
+
+    @media (max-width: 560px) {
+      .card { padding: 30px 24px; }
+      .logo img { height: 38px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="logo" href="/">
+      <!-- Tip: save this logo into /public as logo.webp and change src to "logo.webp" so it doesn't depend on the other site -->
+      <img src="https://cdn.prod.website-files.com/575563f8e00e5fe22ed8614f/62b1dc3bf7e8873f1f15796e_Rannoch_final%20logo-RGB-01.webp" alt="Rannoch Adventure logo">
+    </a>
+    <a class="nav-link" href="#contact">Contact</a>
+  </header>
+
+  <main class="hero">
+    <section class="card">
+      <h1>Rannoch Americas</h1>
+      <p class="tagline">The World's #1 in Ocean Rowing</p>
+      <p>
+        Rannoch Americas brings <strong>Rannoch Adventure</strong> ocean rowing boats,
+        expertise and support to rowers across North, Central and South America.
+      </p>
+      <p>Our full website is coming soon. In the meantime, we'd love to hear from you.</p>
+
+      <div class="contact" id="contact">
+        <h2>Get in touch</h2>
+        <!-- Change the email address in BOTH places on the next line -->
+        <a class="btn" href="mailto:info@rannochamericas.com">info@rannochamericas.com</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; <span id="year"></span> Rannoch Americas &middot; Part of the
+    <a href="https://www.rannochadventure.com/" target="_blank" rel="noopener">Rannoch Adventure</a> family
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
